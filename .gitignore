@@ -1,0 +1,5 @@
+# K230 Vision Track & Obstacle Avoidance
+Micropython project for CanMV IDE
+*.pyc
+__pycache__/
+.DS_Store
